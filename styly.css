@@ -93,3 +93,8 @@ img {
 .caje {
     margin-top: 190px;
 }
+
+.validace {
+    display: flex;
+    flex-direction: row;
+}

@@ -7,45 +7,84 @@
     <title>Měnič nálad</title>
 
     <link rel="stylesheet" href="styly.css">
+
+    <!-- Z NOTEBOOKU -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Bungee+Shade&family=Goldman:wght@400;700&family=Honk&family=Oswald:wght@200..700&family=Quintessential&family=Teko:wght@300..700&display=swap"
         rel="stylesheet">
 
+    <!-- Z PC -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=DynaPuff:wght@400..700&family=Fascinate+Inline&family=Fontdiner+Swanky&family=Monofett&family=Rubik+Glitch+Pop&family=Rubik+Moonrocks&family=Story+Script&display=swap"
+        rel="stylesheet">
+
     <script>
+        // document.addEventListener('DOMContentLoaded', function () {
+
+        //     document.querySelectorAll('.moodChange').forEach(button => {
+        //         button.onclick = () => {
+
+        //             document.body.style.backgroundColor = button.dataset.color
+        //             document.querySelector('#nadpis').style.fontFamily = button.dataset.font
+        //         };
+        //     });
+        // });
+
+
         document.addEventListener('DOMContentLoaded', function () {
-
             document.querySelectorAll('.moodChange').forEach(button => {
-                button.onclick = () => {
-
-                    document.body.style.backgroundColor = button.dataset.color
-                    document.querySelector('#nadpis').style.fontFamily = button.dataset.font
-                };
+                button.addEventListener('click', () => {
+                    const bg = button.dataset.color;
+                    if (!bg) return;
+                    document.body.style.background = bg;
+                    document.querySelector('#nadpis').style.fontFamily = button.dataset.font || '';
+                });
             });
-
         });
+
     </script>
 </head>
 
 <body>
-    <h1 id="nadpis">Změň náladu</h1>
-    <div class="usporadani_tlacitka">
-        <button class="moodChange happy" data-color="yellow" data-font="'Honk'">happy</button>
-        <button class="moodChange sad" data-color="blue" data-font="Quintessential">sad</button>
-        <button class="moodChange angry" data-color="red" data-font="Goldman">angry</button>
-
-        <!-- fonty jakoby nejsou -->
-        <button class="moodChange disgust" data-color="green" data-font="'Honk'">disgust</button>
-        <button class="moodChange fear" data-color="purple" data-font="Quintessential">fear</button>
-        <button class="moodChange anxiety" data-color="orange" data-font="Goldman">anxiety</button>
-        <button class="moodChange envy" data-color="cyan" data-font="'Honk'">envy</button>
-        <button class="moodChange emb" data-color="pink" data-font="Quintessential">embarrasment</button>
-        <button class="moodChange lazy" data-color="gray" data-font="Goldman">laziness</button>
-    </div>
-    <div class="caje">
-        <img src="https://theknowfresno.org/wp-content/uploads/2024/08/Inside-Out-2-Anxiety.jpeg" alt="emoce">
-    </div>
+    <section>
+        <h1 id="nadpis">Změň náladu</h1>
+        <div class="usporadani_tlacitka">
+            <button class="moodChange happy"
+                data-color="linear-gradient(to bottom, rgb(255, 255, 0) 0%, rgb(255, 189, 7) 100%)"
+                data-font="'Honk'">happy</button>
+            <button class="moodChange sad"
+                data-color="linear-gradient(to bottom, rgb(0, 102, 255) 0%, rgb(7, 238, 255) 100%)"
+                data-font="Quintessential">sad</button>
+            <button class="moodChange angry"
+                data-color="linear-gradient(to bottom, rgb(255, 0, 0) 0%, rgb(255, 139, 7) 100%)"
+                data-font="Goldman">angry</button>
+            <button class="moodChange disgust"
+                data-color="linear-gradient(to bottom, rgb(44, 138, 7) 0%, rgb(8, 212, 8) 100%)"
+                data-font="Rubik Moonrocks">disgust</button>
+            <button class="moodChange fear"
+                data-color="linear-gradient(to bottom, rgb(160, 21, 179) 0%, rgb(95, 17, 119) 100%)"
+                data-font="DynaPuff">fear</button>
+            <button class="moodChange anxiety"
+                data-color="linear-gradient(to bottom, rgb(207, 125, 2) 0%, rgb(189, 192, 14) 100%)"
+                data-font="Rubik Glitch Pop">anxiety</button>
+            <button class="moodChange envy"
+                data-color="linear-gradient(to bottom, rgb(6, 224, 231) 0%, rgb(14, 153, 163) 100%)"
+                data-font="Monofett">envy</button>
+            <button class="moodChange emb"
+                data-color="linear-gradient(to bottom, rgb(255, 99, 208) 0%, rgb(107, 39, 96) 100%)"
+                data-font="Fontdiner Swanky">embarrasment</button>
+            <button class="moodChange lazy"
+                data-color="linear-gradient(to bottom, rgb(131, 131, 131) 0%,rgb(53, 53, 53) 100%)"
+                data-font="Story Script">laziness</button>
+        </div>
+        <div class="caje">
+            <img src="https://theknowfresno.org/wp-content/uploads/2024/08/Inside-Out-2-Anxiety.jpeg" alt="emoce">
+        </div>
+    </section>
 </body>
 
 </html>

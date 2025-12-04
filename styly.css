@@ -1,41 +1,95 @@
-body {
+section {
     display: flex;
     flex-direction: column;
+    justify-content: center;
     align-items: center;
-    text-align: center;
+
+    min-height: 100vh;
 }
 
+
 button {
+    min-width: max-content;
     width: 210px;
     margin: 5px;
     height: 60px;
     font-size: 30px;
+
+    border-radius: 10px;
+    border: 3px solid;
+}
+
+button:hover {
+    background-color: rgba(143, 143, 143, 0.9);
 }
 
 .happy {
-    background-color: yellow;
+    background-color: rgb(255, 255, 0);
     font-family: 'Honk';
+    box-shadow: 2px 5px rgb(121, 121, 3);
+
 }
 
 .sad {
     background-color: blue;
     font-family: 'Quintessential';
+    box-shadow: 2px 5px rgb(2, 2, 126);
+
 }
 
 .angry {
     background-color: red;
     font-family: 'Goldman';
+    box-shadow: 2px 5px rgb(105, 3, 3);
 }
 
-.moodChange.active {
-    background-color: blueviolet;
-    transform: scale(1.05);
+.disgust {
+    background-color: green;
+    font-family: 'Rubik Moonrocks';
+    box-shadow: 2px 5px rgb(4, 87, 4);
+}
+
+.fear {
+    background-color: purple;
+    font-family: 'DynaPuff';
+    box-shadow: 2px 5px rgb(58, 3, 58);
+}
+
+.anxiety {
+    background-color: orange;
+    font-family: 'Rubik Glitch Pop';
+    box-shadow: 2px 5px rgb(95, 64, 7);
+}
+
+.envy {
+    background-color: cyan;
+    font-family: 'Monofett';
+    box-shadow: 2px 5px rgb(4, 116, 116);
+}
+
+.emb {
+    background-color: pink;
+    font-family: 'Fontdiner Swanky';
+    box-shadow: 2px 5px rgb(112, 65, 73);
+}
+
+.lazy {
+    background-color: grey;
+    font-family: 'Story Script';
+    box-shadow: 2px 5px rgb(58, 57, 57);
+}
+
+h1 {
+    min-height: 200px;
+    margin: 50px;
+    font-size: 120px;
 }
 
 img {
-   max-width: 800px;
+    max-width: 800px;
+    border-radius: 15px;
 }
 
 .caje {
-    margin-top: 90px;
+    margin-top: 190px;
 }
